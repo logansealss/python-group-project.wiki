@@ -28,7 +28,7 @@
 ## Create New Task
 
 * As a logged in user I want to be able to create a new task.
-  * When on the `/app` page:
+  * When on the `/app/all` page:
     * I will see a `Create a task` button that adds a new task to the list
       * So that I can populate my to-do list.
 
@@ -46,8 +46,32 @@
     * I want to see a button in the toolbar that lets me delete the selected task
     * So that I can remove tasks without completing them.
 
-# Task Summary
-
 # Lists
+
+## View Lists
+* As a logged in user, I want to be able to see all of my lists.
+  * When on the `/app` page:
+    * I want to see my lists displayed on a banner to the left
+      * So that I can see how my tasks are grouped/organized.
+
+## Create New List
+* As a logged in user, I want to be able to easily create a new list.
+  * When on the `/app` page:
+    * I want to see a plus button next to my lists that lets me add a new list
+      * So that I can easily organize my tasks.
+
+## Edit Existing Lists
+* As a logged in user, I want to be able to rename my list.
+  * When on the `/app` page:
+    * I want a button to appear next to the list that lets me rename my list
+      * So that I can change the name of my list.
+
+## Delete Existing Lists
+* As a logged in user, I want to be able to delete my lists.
+  * When on the `/app` page:
+    * I want a button to appear next to the list that lets me delete my list
+      * So that I can remove lists that I no longer need.
+
+# Task Summary
 
 # Search
