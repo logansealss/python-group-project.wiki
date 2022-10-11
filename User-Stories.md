@@ -14,6 +14,15 @@
 
 ## Login as Demo User
 
-* As an unregistered unauthorized user I
+* As an unregistered unauthorized user I...
+
+#Tasks
+
+## Create New Task
+
+## Edit Existing Task
+
+## Delete Task
+
 
 
