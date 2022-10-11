@@ -1,6 +1,6 @@
 # MVP List
 
-
+A task and time management clone of Remember the Milk that allows users to manage tasks.
 
 ## User Authentication
 
@@ -9,20 +9,23 @@
 - Existing users can log in to their account.
 - Users can log out of their account and be redirected to the landing page.
 
-## Dashboard & Portfolio
+## Tasks
 
-- Logged in users can view their dashboard.
-- Logged in users can search for assets/stocks.
-- Logged in users can manage their watchlists.
+- A logged in user can view their tasks.
+- A logged in user can create or delete a task.
+- A logged in user can update their tasks.
 
-## Watchlists
+## Lists
 
-- Logged in users can view their watchlists.
-- Logged in users can create new watchlists and delete existing watchlists.
-- Logged in users can edit the names of their watchlists.
-- Logged in users can add and remove assets from their watchlists.
+- A logged in user can view their lists and the tasks that they hold.
+- A logged in user can create or delete a list.
+- A logged in user can update the name of a list.
+- A logged in user can add or remove tasks from a list.
 
-## Assets/Stock Search
+## List Summary
 
-- Logged in users can search for a stock/asset by name or stock symbol.
-- Logged in users can view the detail of a stock/asset.
+- A logged in user can view the details of a list including the number of tasks, number of tasks completed, and estimated time to complete the tasks.
+
+## Search
+
+- A logged in user can search their tasks by name.
