@@ -3,5 +3,3 @@
 ## [Features](https://github.com/logansealss/python-group-project/wiki/Features)
 
 Details on the features of the app.
-
-test edit
