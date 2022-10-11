@@ -20,7 +20,10 @@
 
 ## Viewing Existing Tasks
  
-* As a logged in user I...
+* As a logged in user I want to easily see all of my tasks.
+  * When on the `/all` page:
+    * I will see all of my tasks listed in the center of the screen
+      * so that I can easily determine what I need to do. 
 
 ## Create New Task
 
