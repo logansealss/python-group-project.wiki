@@ -2,6 +2,8 @@
 
 ## Signup
 
+* As an unregistered unauthorized user I ...
+
 ## Login
 
 ## Logout
