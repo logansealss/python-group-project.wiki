@@ -18,11 +18,18 @@
 
 # Tasks
 
+## Viewing Existing Tasks
+ 
+* As a logged in user I...
+
 ## Create New Task
+
+* As a logged in user I... 
 
 ## Edit Existing Task
 
+* As a logged in user I...
+
 ## Delete Task
 
-
-
+* As a logged in user I...
