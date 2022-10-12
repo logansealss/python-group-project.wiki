@@ -22,9 +22,11 @@ A task and time management clone of Remember the Milk that allows users to manag
 - A logged in user can update the name of a list.
 - A logged in user can add or remove tasks from a list.
 
-## List Summary
+## Tags
 
-- A logged in user can view the details of a list including the number of tasks, number of tasks completed, and estimated time to complete the tasks.
+- A logged in user can view their tags and the associated tasks.
+- A logged in user can create or delete a tag.
+- A logged in user can add a tag to and remove a tag from a task.
 
 ## Search
 
