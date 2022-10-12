@@ -2,7 +2,7 @@
 
 ## Tasks
 
-| Syntax                     | Route                          |
+| Feature                    | Route                          |
 | -----------                | -----------                    |
 | Create a task              | ```POST /api/tasks```          |
 | Get all tasks for a user   | ```GET /api/tasks```           |
@@ -14,7 +14,7 @@
 
 ## Lists
 
-| Syntax                     | Route                          |
+| Feature                    | Route                          |
 | -----------                | -----------                    |
 | Create a list              | ```POST /api/lists```          |
 | Get all lists for a user   | ```GET /api/lists```           |
@@ -24,7 +24,7 @@
 
 ## Tags
 
-| Syntax                     | Route                          |
+| Feature                    | Route                          |
 | -----------                | -----------                    |
 | Create a tag               | ```POST /api/tags```           |
 | Get all tags for a user    | ```GET /api/tags```            |
