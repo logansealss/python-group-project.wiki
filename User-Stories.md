@@ -72,6 +72,24 @@
     * I want a button to appear next to the list that lets me delete my list
       * So that I can remove lists that I no longer need.
 
-# Task Summary
+# Tags
+## Create Tag
+* As a logged in user, I want to be able to create tags for my tasks
+  * when on the `/app` page:
+    * I want to be able to add tags that can be used on tasks
 
+## Delete Tag
+  * As a logged in user, I want to be able to delete tags
+    * when on the `/app` page:
+      * I want to see a small button on the tag that deletes it
+
+## View Tags
+  * As a logged in user, I want to see the tags I have created 
+    * when on the `/app` page: 
+       * I want to see the tags I have created listed in the sidebar
+ 
 # Search
+## Create Search
+  * As a logged in user, I want to be able to search for tasks using a search bar
+    * when on the `/app` page:
+      * I want to see a search bar at the top that allows me to search tasks by name
