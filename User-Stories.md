@@ -9,7 +9,7 @@
             - So that I can seamlessly access the site's functionality
     - When I enter invalid data on the sign-up form:
         - I would like the website to inform me of the validations I failed to pass.
-        - So that I can try to signup again.
+            - So that I can try to signup again.
 
 ## Login
 
