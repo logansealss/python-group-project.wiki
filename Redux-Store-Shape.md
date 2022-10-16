@@ -30,12 +30,12 @@
             list: <listId>
             notes: <string>
         }
-        tags: {
-            <tagId>: {
-                id: <int>,
-                tag: <string>
-                color: <string>
-            }
+    }
+    tags: {
+        <tagId>: {
+            id: <int>,
+            tag: <string>
+            color: <string>
         }
     }
 }
