@@ -9,7 +9,7 @@
 | Get a task by id           | ```GET /api/tasks/:id```       |
 | Delete a task by id        | ```DELETE /api/tasks/:id```    |
 | Update a task by id        | ```PUT /api/tasks/:id```       |
-| Add a tag to a task by id  | ```POST /api/tasks/:taskId/tags/tagId``` |
+| Add a tag to a task by id  | ```PUT /api/tasks/:taskId/tags/:tagId``` |
 | Remove a tag from a task by id  | ```DELETE /api/tasks/:taskId/tags/:tagId``` |
 
 ## Lists
