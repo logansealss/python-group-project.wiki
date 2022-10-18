@@ -18,7 +18,7 @@
             name: <string>
             complete: <boolean>
             priority: <int>
-           startDate: <datetime>
+            startDate: <datetime>
             dueDate: <datetime>
             duration: <int:minutes>
             list: <listId>
