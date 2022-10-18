@@ -39,6 +39,7 @@
             id: <int>,
             name: <string>
             color: <string>
+            taskCount: <int>
         }
     }
 }
