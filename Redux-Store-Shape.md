@@ -35,7 +35,7 @@
     tags: {
         <tagId>: {
             id: <int>,
-            tag: <string>
+            name: <string>
             color: <string>
         }
     }
