@@ -10,6 +10,7 @@
                  startDate: <datetime>
                  dueDate: <datetime>
                  duration: <int:minutes>
+                 tags: [<tagId>]
                  list: <int>
             }
         }
@@ -22,6 +23,7 @@
             dueDate: <datetime>
             duration: <int:minutes>
             list: <listId>
+            tags: [<tagId>]
             notes: <string>
         }
     }
