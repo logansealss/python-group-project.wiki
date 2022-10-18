@@ -2,12 +2,6 @@
 {
     session: {}
     tasks: {    
-        lists: {
-            <listId>: {
-                name: <string>
-                taskCount: <int>
-            }
-        }
         allTasks: {
             <taskId>: {
                  name: <string>
@@ -29,6 +23,13 @@
             duration: <int:minutes>
             list: <listId>
             notes: <string>
+        }
+    }
+    lists: {
+        <listId>: {
+            id: <int>
+            name: <string>
+            taskCount: <int>
         }
     }
     tags: {
